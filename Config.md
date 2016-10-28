@@ -33,4 +33,4 @@ For Bob, the message `Hello @Bob! How are you today?` would be translated to `He
       playerNamePrefix: "&c&l"
       playerNameSuffix: "&e&n"
 
-This would match `Warning !Bob!, do that again and you will be banned!`, and would show as `Warning &c&lBob&e&n, do that again and you will be banned!`
+This would match `Warning !Bob!, do that again and you will be banned!`, and would show as `Warning &c&l!Bob!&e&n, do that again and you will be banned!`
